@@ -35787,8 +35787,8 @@ SAnim_Push:
 SonicAniData:			offsetTable
 SonAni_Walk_ptr:		offsetTableEntry.w SonAni_Walk		;  0 ;   0
 SonAni_Run_ptr:			offsetTableEntry.w SonAni_Run		;  1 ;   1
-SonAni_Roll_ptr:		offsetTableEntry.w SonAni_Float2		;  2 ;   2
-SonAni_Roll2_ptr:		offsetTableEntry.w SonAni_Float2		;  3 ;   3
+SonAni_Roll_ptr:		offsetTableEntry.w SonAni_Roll		;  2 ;   2
+SonAni_Roll2_ptr:		offsetTableEntry.w SonAni_Roll2		;  3 ;   3
 SonAni_Push_ptr:		offsetTableEntry.w SonAni_Push		;  4 ;   4
 SonAni_Wait_ptr:		offsetTableEntry.w SonAni_Wait		;  5 ;   5
 SonAni_Balance_ptr:		offsetTableEntry.w SonAni_Balance	;  6 ;   6
@@ -35800,7 +35800,7 @@ SonAni_GetUp_ptr:		offsetTableEntry.w SonAni_GetUp		; 11 ;  $B
 SonAni_Balance2_ptr:		offsetTableEntry.w SonAni_Balance2	; 12 ;  $C
 SonAni_Stop_ptr:		offsetTableEntry.w SonAni_Stop		; 13 ;  $D
 SonAni_Float_ptr:		offsetTableEntry.w SonAni_Float		; 14 ;  $E
-SonAni_Float2_ptr:		offsetTableEntry.w SonAni_Roll	; 15 ;  $F
+SonAni_Float2_ptr:		offsetTableEntry.w SonAni_Float2	; 15 ;  $F
 SonAni_Spring_ptr:		offsetTableEntry.w SonAni_Spring	; 16 ; $10
 SonAni_Hang_ptr:		offsetTableEntry.w SonAni_Hang		; 17 ; $11
 SonAni_Dash2_ptr:		offsetTableEntry.w SonAni_Dash2		; 18 ; $12
